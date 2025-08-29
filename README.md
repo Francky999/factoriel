@@ -1,0 +1,1 @@
+The factoriel function returns the factorial of an given Integer n.
